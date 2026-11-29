@@ -1,5 +1,5 @@
 ---
-title: Notebook
+title: Quotations & Notes
 listing:
   contents: entries
   sort: "date desc"
@@ -7,4 +7,4 @@ listing:
   feed: true
 ---
 
-Quotations, reading notes, and occasional reflections.
+Quotations I want to remember, notes on what I'm reading, and questions I'm still thinking about.
