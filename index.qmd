@@ -3,6 +3,7 @@ title: Notes
 listing:
   contents: entries
   sort: "date desc"
+  fields: [title, categories, description]
   categories: true
   feed: true
 ---
