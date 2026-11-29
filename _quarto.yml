@@ -10,8 +10,6 @@ website:
   description: "Quotations, reading notes, and reflections."
   navbar:
     left:
-      - href: index.qmd
-        text: Notebook
       - about.qmd
     right:
       - icon: rss
