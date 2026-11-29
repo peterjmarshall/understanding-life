@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - CNAME
 
 website:
   title: Notebook
@@ -14,8 +16,6 @@ website:
     right:
       - icon: rss
         href: index.xml
-  resources:
-    - CNAME
 
 format:
   html:
