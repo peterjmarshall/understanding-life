@@ -1,0 +1,10 @@
+---
+title: Notebook
+listing:
+  contents: entries
+  sort: "date desc"
+  categories: true
+  feed: true
+---
+
+Quotations, reading notes, and occasional reflections.
