@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: Notebook
+  site-url: https://understanding-life.com
+  description: "Quotations, reading notes, and reflections."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Notebook
+      - about.qmd
+    right:
+      - icon: rss
+        href: index.xml
+  resources:
+    - CNAME
+
+format:
+  html:
+    theme: cosmo
+    fontsize: 1.1rem
+    linestretch: 1.55
