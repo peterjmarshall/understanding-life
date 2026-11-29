@@ -1,0 +1,13 @@
+---
+title: "Entry title"
+date: YYYY-MM-DD
+categories:
+  - Quotations
+draft: true
+---
+
+> Quotation
+
+Author, *Title*, page or [source link](https://example.com).
+
+Optional reflection.
