@@ -6,5 +6,3 @@ listing:
   categories: true
   feed: true
 ---
-
-Quotations I want to remember, notes on what I'm reading, and questions I'm still thinking about.
