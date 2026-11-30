@@ -1,0 +1,9 @@
+/* Align listing entries with the page heading when metadata is hidden. */
+.quarto-post .metadata {
+  display: none;
+}
+
+/* Give the category label a little room below the title. */
+.quarto-post .listing-categories {
+  margin-top: 0.4rem;
+}
