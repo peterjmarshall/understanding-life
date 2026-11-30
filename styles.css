@@ -1,6 +1,17 @@
-/* Align listing entries with the page heading when metadata is hidden. */
+/* Hide listing metadata and let each entry use the full column width,
+   so entries line up with the page heading. */
 .quarto-post .metadata {
   display: none;
+}
+
+.quarto-post.image-right,
+.quarto-post.image-left {
+  flex-direction: column;
+  gap: 0;
+}
+
+.quarto-post .body {
+  flex-basis: 100%;
 }
 
 /* Give the category label a little room below the title. */
