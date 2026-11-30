@@ -1,5 +1,6 @@
 ---
 title: Notes
+pagetitle: "Understanding Life"
 listing:
   contents: entries
   sort: "date desc"
