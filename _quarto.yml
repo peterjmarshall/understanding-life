@@ -5,7 +5,7 @@ project:
     - CNAME
 
 website:
-  title: Notebook
+  title: "Understanding Life"
   site-url: https://understanding-life.com
   description: "Quotations, reading notes, and reflections."
   navbar:
